@@ -1,0 +1,2 @@
+Entwirf ein Python-CLI-Tool namens monitor.py mit der Bibliothek rich und psutil. Es soll ein Live-Terminal-Dashboard anzeigen mit: 1. CPU- und RAM-Auslastung als farbige Fortschrittsbalken, 2. Den Top-5-Prozessen nach RAM-Verbrauch in einer sortierten Tabelle, 3. Einer Tastenkombination oder sauberen Beendigung per Strg+C. Erstelle zuerst nur den Plan und die Projektstruktur.
+

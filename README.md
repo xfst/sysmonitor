@@ -1,4 +1,4 @@
-# SysMonitor
+# SysMonitor / opencode created
 
 Kleines Python-CLI-Tool, das ein Live-Terminal-Dashboard für Systemmetriken anzeigt.
 
